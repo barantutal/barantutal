@@ -1,21 +1,175 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-labelledby="t d">
-  <title id="t">Baran Tutal</title>
-  <desc id="d">Software engineer. Builds with AI agents and answers for what ships.</desc>
-  <rect x="0.75" y="0.75" width="998.5" height="248.5" rx="14" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
-  <text x="56" y="70" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="600" fill="#1f2328">bt<tspan fill="#0b5fd3">.</tspan></text>
-  <text x="54" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.2" fill="#1f2328">Baran Tutal</text>
-  <text x="56" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="21" fill="#59636e">Software engineer</text>
-  <text x="56" y="206" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#59636e">builds with AI agents <tspan fill="#0b5fd3">/</tspan> answers for what ships</text>
-  <line x1="630" y1="66" x2="630" y2="184" stroke="#c8d1da" stroke-width="1" stroke-dasharray="3 5"/>
-  <line x1="854" y1="66" x2="854" y2="184" stroke="#c8d1da" stroke-width="1" stroke-dasharray="3 5"/>
-  <line x1="742" y1="102" x2="742" y2="220" stroke="#c8d1da" stroke-width="1" stroke-dasharray="3 5"/>
-  <path d="M742 148 L854 184 L742 220 L630 184 Z" fill="#f6f8fa" fill-opacity="0.92" stroke="#59636e" stroke-opacity="0.55" stroke-width="1.5" stroke-linejoin="round"/>
-  <line x1="862" y1="184" x2="876" y2="184" stroke="#c8d1da" stroke-width="1"/>
-  <text x="884" y="188" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#59636e">deployment</text>
-  <path d="M742 89 L854 125 L742 161 L630 125 Z" fill="#f6f8fa" fill-opacity="0.92" stroke="#59636e" stroke-opacity="0.55" stroke-width="1.5" stroke-linejoin="round"/>
-  <line x1="862" y1="125" x2="876" y2="125" stroke="#c8d1da" stroke-width="1"/>
-  <text x="884" y="129" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#59636e">data mapping</text>
-  <path d="M742 30 L854 66 L742 102 L630 66 Z" fill="#0b5fd3" fill-opacity="0.16" stroke="#0b5fd3" stroke-opacity="1" stroke-width="1.5" stroke-linejoin="round"/>
-  <line x1="862" y1="66" x2="876" y2="66" stroke="#c8d1da" stroke-width="1"/>
-  <text x="884" y="70" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0b5fd3">application</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 416" width="1100" height="416" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I’m Baran Tutal.</title>
+  <desc id="desc">Software engineer in Istanbul, Türkiye. A retro computer smiles in orange pixels.</desc>
+  <style>
+    .glint { fill: #1e1d19; stroke: #1e1d19 }
+    .rays { stroke: #1e1d19 }
+    @media (prefers-reduced-motion: no-preference) {
+      .eyes { transform-origin: 133px 90px; animation: blink 5s infinite }
+      @keyframes blink { 0%, 44%, 48%, 100% { transform: scaleY(1) } 46% { transform: scaleY(.08) } }
+    }
+  </style>
+  <rect x="1" y="1" width="1098" height="414" rx="24" fill="#faf8f1" stroke="#e4dfd4" stroke-width="2"/>
+  <g fill="#1e1d19" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <circle cx="77" cy="76" r="13" fill="#f6531c" fill-opacity=".16"/>
+    <circle cx="77" cy="76" r="7" fill="#f6531c"/>
+    <text x="103" y="83" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="1.8">SOFTWARE ENGINEER</text>
+    <g font-size="90" font-weight="700" letter-spacing="-5">
+      <text x="60" y="183">Hi, I’m</text>
+      <text x="60" y="272" fill="#f6531c">Baran Tutal.</text>
+    </g>
+    <g transform="translate(64 317)" fill="none" stroke="#1e1d19" stroke-width="2.3">
+      <path d="M12 26S2 16 2 10a10 10 0 0 1 20 0c0 6-10 16-10 16Z"/>
+      <circle cx="12" cy="10" r="3.5"/>
+    </g>
+    <text x="102" y="339" font-size="26" font-weight="500" letter-spacing="-.6">Istanbul, Türkiye</text>
+  </g>
+  <g transform="translate(584 13) scale(.765)" fill="none" stroke="#1e1d19" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+    <defs>
+        <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(25)">
+            <circle cx="2" cy="2" r="1.05" fill="#1e1d19" stroke="none"/>
+        </pattern>
+        <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(36)">
+            <path d="M0 0v4" stroke-width="2.8"/>
+        </pattern>
+        <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+            <path d="M0 0h4" stroke="#fff" stroke-width=".7"/>
+        </pattern>
+        <path id="spark" d="M0 -30Q3 -4 23 0Q3 3 0 30Q-3 4 -23 0Q-3 -3 0 -30Z"/>
+        <path id="side" d="M385 131 509 78q7 2 7 16v236q0 14-11 20l-109 52-20-4Z"/>
+        <path id="key" d="M0 9V1L4 -4h13l2 6v7Z"/>
+        <path id="wire" d="M491 318C631 292 582 409 524 378S422 393 450 420M163 310C72 291 40 346 134 363"/>
+    </defs>
+    <!-- Printed shadows and coiled cords -->
+    <path class="shadow" fill="url(#dots)" stroke="none" d="m22 401 202-113 366 56-173 88 114 20-64 24-108-17-52 27Z"/>
+    <use xlink:href="#wire" stroke-width="8"/>
+    <use xlink:href="#wire" stroke-width="1.6" stroke="#ede6d6" y="-1"/>
+    <g fill="#1e1d19">
+        <path d="M170 345v24l213 44 117-57v-24Z"/>
+        <path d="M153 356v12l221 46 22-11Z"/>
+    </g>
+    <!-- Case, lid and vents -->
+    <path fill="#fffcf0" d="m147 91 109-51q9-5 23-3l218 35q16 2 18 15l-123 63Z"/>
+    <use xlink:href="#side" fill="#ded8c9"/>
+    <use xlink:href="#side" fill="url(#dots)"/>
+    <path d="m434 114 1 269M490 116v232M233 60l220 36" stroke-width="1.8"/>
+    <path d="m225 62 222 36M439 114v262" stroke="#fff9e8" stroke-width="2"/>
+    <path d="M401 390 509 338" stroke-width="4"/>
+    <g transform="matrix(1 -.46 0 1 443 289)" fill="#1e1d19" stroke-width="1">
+            <rect x="0" width="3" height="51" rx="1.5"/>
+            <rect x="6" width="3" height="51" rx="1.5"/>
+            <rect x="12" width="3" height="51" rx="1.5"/>
+            <rect x="18" width="3" height="51" rx="1.5"/>
+            <rect x="24" width="3" height="51" rx="1.5"/>
+            <rect x="30" width="3" height="51" rx="1.5"/>
+            <rect x="36" width="3" height="51" rx="1.5"/>
+            <rect x="42" width="3" height="51" rx="1.5"/>
+            <rect x="48" width="3" height="51" rx="1.5"/>
+            <rect x="54" width="3" height="51" rx="1.5"/>
+    </g>
+    <g transform="matrix(1 -.46 0 1 448 132)" fill="#1e1d19" stroke-width="1">
+            <rect y="0" width="33" height="2.5" rx="1"/>
+            <rect y="6" width="33" height="2.5" rx="1"/>
+            <rect y="12" width="33" height="2.5" rx="1"/>
+            <rect y="18" width="33" height="2.5" rx="1"/>
+            <rect y="24" width="33" height="2.5" rx="1"/>
+            <rect y="30" width="33" height="2.5" rx="1"/>
+    </g>
+    <path d="m288 54 82 13-17 8-83-13Z" fill="#1e1d19" stroke-width="2"/>
+    <path d="m278 62 11-5 72 11" stroke="#a5a299" stroke-width="2"/>
+    <g transform="matrix(1 .175 0 1 138 86)">
+        <rect width="267" height="274" rx="19" fill="#f6f1e3"/>
+        <path d="M5 236V21Q5 5 21 5h220" stroke="#fffef9" stroke-width="6"/>
+        <path d="M9 266q5 4 16 4h222q16 0 16-17V19" stroke="#cdc7b9" stroke-width="4"/>
+        <rect x="17" y="18" width="233" height="180" rx="21" fill="#c9c4b8" stroke-width="2.6"/>
+        <path d="M23 191 47 155 222 51l22-26q6 6 6 20v127q0 26-25 26H44q-15 0-21-7Z" fill="#fffdf3" stroke-width="1.8"/>
+        <path d="M19 166V42q0-22 24-22h184L78 114Z" fill="url(#hatch)" stroke="none"/>
+        <path d="M42 42Q53 31 133 31t92 11q10 10 10 66t-10 66q-11 10-92 10t-91-10q-10-10-10-66t10-66Z" fill="#201f1c"/>
+        <path d="M43 48q12-14 125-10L39 138Q34 76 43 48Z" fill="#ffffff" opacity=".045" stroke="none"/>
+        <path d="M45 76q1-23 10-26 5-2 17-3m9-1 9-1" stroke="#6e6a61" stroke-width="4"/>
+        <g fill="#ff612c" stroke="none">
+            <g class="eyes"><path d="M91 73h15v32H91zM160 73h15v32h-15z"/></g>
+            <path d="M82 116h12v12h12v9h54v-9h12v-12h12v16h-10v10h-11v7h-60v-7H92v-10H82Z"/>
+        </g>
+        <rect x="40" y="46" width="188" height="123" fill="url(#scan)" stroke="none" opacity=".35"/>
+        <g stroke-width="2.5">
+            <rect x="23" y="221" width="28" height="28" rx="4" fill="#ff602c"/>
+            <path d="M37 227v16m-7-12 14 8m0-8-14 8" stroke-width="3"/>
+            <rect x="111" y="221" width="131" height="10" rx="4" fill="#242320"/>
+            <path d="M115 225h120" stroke="#646059" stroke-width="1.5"/>
+            <rect x="218" y="239" width="22" height="6" rx="2" fill="#ece5d6"/>
+            <circle cx="116" cy="242" r="3" fill="#ff602c" stroke-width="1.5"/>
+        </g>
+    </g>
+    <!-- Mechanical keyboard -->
+    <path d="m44 391 88-48 252 46 2 17-87 59-255-54Z" fill="#c7c3b9"/>
+    <path d="m44 391 254 51 86-53-252-46Z" fill="#fffbee"/>
+    <path d="m298 442 1 23 87-59-2-17Z" fill="url(#hatch)"/>
+    <path d="m48 406 249 52m-246-59 240 49" stroke-width="1.4"/>
+    <g transform="matrix(.94 .185 -1.04 .595 134 351)" stroke-width="2.5">
+        <rect width="253" height="63" fill="#292722" rx="4"/>
+            <g transform="translate(0 0)" fill="#fffbef">
+                    <use xlink:href="#key" x="0" fill="#ff602c"/>
+                    <use xlink:href="#key" x="21" fill="#fffbef"/>
+                    <use xlink:href="#key" x="42" fill="#fffbef"/>
+                    <use xlink:href="#key" x="63" fill="#fffbef"/>
+                    <use xlink:href="#key" x="84" fill="#fffbef"/>
+                    <use xlink:href="#key" x="105" fill="#fffbef"/>
+                    <use xlink:href="#key" x="126" fill="#fffbef"/>
+                    <use xlink:href="#key" x="147" fill="#fffbef"/>
+                    <use xlink:href="#key" x="168" fill="#fffbef"/>
+                    <use xlink:href="#key" x="189" fill="#fffbef"/>
+                    <use xlink:href="#key" x="210" fill="#fffbef"/>
+                    <use xlink:href="#key" x="231" fill="#fffbef"/>
+            </g>
+            <g transform="translate(0 16)" fill="#fffbef">
+                    <use xlink:href="#key" x="0" fill="#fffbef"/>
+                    <use xlink:href="#key" x="21" fill="#fffbef"/>
+                    <use xlink:href="#key" x="42" fill="#fffbef"/>
+                    <use xlink:href="#key" x="63" fill="#fffbef"/>
+                    <use xlink:href="#key" x="84" fill="#fffbef"/>
+                    <use xlink:href="#key" x="105" fill="#fffbef"/>
+                    <use xlink:href="#key" x="126" fill="#fffbef"/>
+                    <use xlink:href="#key" x="147" fill="#fffbef"/>
+                    <use xlink:href="#key" x="168" fill="#fffbef"/>
+                    <use xlink:href="#key" x="189" fill="#fffbef"/>
+                    <use xlink:href="#key" x="210" fill="#fffbef"/>
+                    <use xlink:href="#key" x="231" fill="#fffbef"/>
+            </g>
+            <g transform="translate(0 32)" fill="#fffbef">
+                    <use xlink:href="#key" x="0" fill="#fffbef"/>
+                    <use xlink:href="#key" x="21" fill="#fffbef"/>
+                    <use xlink:href="#key" x="42" fill="#fffbef"/>
+                    <use xlink:href="#key" x="63" fill="#fffbef"/>
+                    <use xlink:href="#key" x="84" fill="#fffbef"/>
+                    <use xlink:href="#key" x="105" fill="#fffbef"/>
+                    <use xlink:href="#key" x="126" fill="#fffbef"/>
+                    <use xlink:href="#key" x="147" fill="#fffbef"/>
+                    <use xlink:href="#key" x="168" fill="#fffbef"/>
+                    <use xlink:href="#key" x="189" fill="#fffbef"/>
+                    <use xlink:href="#key" x="210" fill="#fffbef"/>
+                    <use xlink:href="#key" x="231" fill="#fffbef"/>
+            </g>
+            <g transform="translate(0 48)" fill="#fffbef">
+                    <use xlink:href="#key" x="0" fill="#fffbef"/>
+                    <use xlink:href="#key" x="21" fill="#fffbef"/>
+                    <use xlink:href="#key" x="42" fill="#fffbef"/>
+                    <use xlink:href="#key" x="189" fill="#fffbef"/>
+                    <use xlink:href="#key" x="210" fill="#fffbef"/>
+                    <use xlink:href="#key" x="231" fill="#fffbef"/>
+            </g>
+        <path d="M63 57v-9l4-4h119l2 6v7Z" fill="#fffbef"/>
+    </g>
+    <!-- Mouse -->
+    <path d="M400 447v-7q1-14 34-28 26-11 53 6 14 9 9 22-4 10-34 24-6 3-17 1l-34-8q-11-3-11-10Z" fill="#fffbed"/>
+    <path d="M402 446q9 7 44 11 13 2 35-13 15-10 12-18 10 11-6 23l-27 16q-8 4-48-8-11-3-10-11Z" fill="url(#dots)" stroke-width="2"/>
+    <path d="M427 416q36 4 52 15l12-8m-41-2 16-10" stroke-width="2"/>
+    <g class="twinkle" fill="#ff5b24" stroke-width="2.8">
+        <use xlink:href="#spark" transform="translate(80 158) scale(1.18)"/>
+        <use xlink:href="#spark" transform="translate(555 247) scale(.94)"/>
+    </g>
+    <use class="glint" xlink:href="#spark" transform="translate(100 207) scale(.45)" fill="#201f1c"/>
+    <use class="glint" xlink:href="#spark" transform="translate(564 194) scale(.45)" fill="#201f1c"/>
+    <path class="rays" d="m118 71-25-17m39 6-9-27m-12 54-21-1m437-28 16-18m-10 31 23-7" stroke-width="4.4"/>
+  </g>
 </svg>
