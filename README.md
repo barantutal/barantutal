@@ -1,9 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Baran Tutal — systems architect. Multi-tenant SaaS, ERP integration, AI agent workflows.">
+  <img src="assets/banner-light.svg" width="100%" alt="Baran Tutal — software engineer. Builds with AI agents and answers for what ships.">
 </picture>
 
-I help teams take a working prototype to its first real customer. I test a product's riskiest assumption early, then turn what works into a system the team can run with confidence on its own.
+**I build with AI agents and answer for what ships.**
+
+AI has made a working demo cheap. The expensive part comes after it: the order that arrives twice, the ERP that does not answer, the customer who must see only their own records. I use agents to test ideas and write code faster, and I keep the architecture decisions, the acceptance tests and the release in my own hands.
 
 I have built sales automation, ERP integrations and multi-tenant SaaS systems with teams in Türkiye and Europe. Based in İstanbul.
 
@@ -15,7 +17,7 @@ I have built sales automation, ERP integrations and multi-tenant SaaS systems wi
 
 [![License: MIT](https://img.shields.io/github/license/barantutal/AgentVan?color=blue)](https://github.com/barantutal/AgentVan/blob/main/LICENSE) [![Last commit](https://img.shields.io/github/last-commit/barantutal/AgentVan)](https://github.com/barantutal/AgentVan/commits/main)
 
-**A local-first control panel, cross-session memory engine and Git worktree orchestrator for coding agents.** It runs Claude Code, OpenAI Codex, Gemini CLI and Antigravity CLI sessions from one browser tab or a standalone desktop app.
+**A local-first control panel, cross-session memory engine and Git worktree orchestrator for coding agents.** I built it to run my own agent sessions. It runs Claude Code, OpenAI Codex, Gemini CLI and Antigravity CLI sessions from one browser tab or a standalone desktop app.
 
 - **Persistent terminals.** Sessions run in an isolated `tmux` server and survive closing the browser, the desktop window or the daemon.
 - **Attention routing.** Hook-driven status brings the sessions waiting on a permission or an answer to the top, with desktop notifications.
