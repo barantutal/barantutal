@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Baran Tutal — independent systems architect and technical partner. Multi-tenant SaaS, ERP integration, AI agent workflows.">
+  <img src="assets/banner-light.svg" width="100%" alt="Baran Tutal — systems architect. Multi-tenant SaaS, ERP integration, AI agent workflows.">
 </picture>
 
 I help teams take a working prototype to its first real customer. I test a product's riskiest assumption early, then turn what works into a system the team can run with confidence on its own.
